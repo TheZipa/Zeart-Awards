@@ -26,12 +26,12 @@ if (!token || !guildId) {
 }
 
 const DEFAULT_TEXTS = {
-  siteTitle: "Zeart Awards 2025",
+  siteTitle: "Zeart Awards 2026",
   siteSubtitle: "Годовые номинации участников Zeart",
 
-  prefaceTitle: "Добро пожаловать на Zeart Awards 2025",
+  prefaceTitle: "Добро пожаловать на Zeart Awards 2026",
   prefaceText:
-    "Здесь собраны годовые номинации участников Zeart. Листай вниз и выбирай свою любимую номинацию — а мы устроим праздник при каждом открытии.",
+    "Здесь собраны годовые номинации участников Zeart. Листай вправо и выбирай свою любимую номинацию — а мы устроим праздник при каждом открытии.",
 
   afterwordTitle: "Спасибо, что были с Zeart!",
   afterwordText:
