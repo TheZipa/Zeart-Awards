@@ -1,8 +1,8 @@
 {
-  "siteTitle": "Zeart Awards 2025",
+  "siteTitle": "Zeart Awards 2026",
   "siteSubtitle": "Годовые номинации участников Zeart",
   "preface": {
-    "title": "Добро пожаловать на Zeart Awards 2025",
+    "title": "Добро пожаловать на Zeart Awards 2026",
     "text": "Здесь собраны самые лучшие годовые номинации Zeart, которые были отобраны участниками сервера"
   },
   "afterword": {
@@ -10,97 +10,21 @@
     "text": "Это был хоть и довольно скромный год, однако мы в этом году увидели и много нового, интересного, атмосферного и приятного. Большое спасибо всем, кто в этом году был на Zeart и проводил время в нашей комании. Очень надеемся, что в будущем наше уютное сообщество станет ещё теплее, лучше, комфортнее и пополнит нашу компанию новыми интересными и хорошими ребятами ✨"
   },
   "nominations": [
-	{
-      "id": "masterpiece",
-      "title": "Художники года",
-      "description": "Лучшие художники в этом году",
+    {
+      "id": "voice-channel",
+      "title": "Голосовой канал года",
+      "description": "Самый посещаемый голосовой канал — ~4 125 посещения",
       "nominees": [
         {
-          "type": "discord",
-          "id": "381773709729464320"
-        },
-        {
-          "type": "discord",
-          "id": "420886647538712576"
-        }
-      ]
-    },
-	{
-      "id": "voice-channels",
-      "title": "Голосовые каналы года",
-      "description": "Лучшие голосовые каналы этого года",
-      "nominees": [
-        {
-          "type": "custom",
-          "title": "Изотопия"
-        },
-		{
           "type": "custom",
           "title": "Гараж"
         }
       ]
     },
-	{
-      "id": "member",
-      "title": "Участник года",
-      "description": "Самый лучший участник",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "290506098052694028"
-        }
-      ]
-    },
-	{
-      "id": "pedik",
-      "title": "Педик года",
-      "description": "Самый главный гейчик",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "670263400755888128"
-        }
-      ]
-    },
-	{
-      "id": "clip",
-      "title": "Клип года",
-      "description": "Лучший клип в этом году",
-      "nominees": [
-        {
-          "type": "video",
-          "title": "Dias vs Door - Outlast",
-          "videoUrl": "assets/pivos-door.mp4"
-        }
-      ]
-    },
-	{
-      "id": "game",
-      "title": "Игра года",
-      "description": "Лучшая игра этого года",
-      "nominees": [
-        {
-          "type": "custom",
-          "title": "VALORANT",
-          "imageUrl": "assets/valorant.jpg"
-        }
-      ]
-    },
     {
-      "id": "ban",
-      "title": "Бан года",
-      "description": "Тот, кто больше всего заслуживает бан на сервере",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "853978169757794304"
-        }
-      ]
-    },
-	{
-      "id": "pizdaball",
-      "title": "Пиздабол года",
-      "description": "Главный обманщик этого года",
+      "id": "voice-time",
+      "title": "Время в войсе года",
+      "description": "Наибольшое время в войсе за всё время — 158 д",
       "nominees": [
         {
           "type": "discord",
@@ -108,36 +32,43 @@
         }
       ]
     },
-	{
-      "id": "nerd",
-      "title": "Нёрд года",
-      "description": "Нёрд, гей, обсос",
+    {
+      "id": "voice-streak",
+      "title": "Время в войсе подряд года",
+      "description": "Наибольшое время в войсе подряд — 1 д 20 ч 11 мин",
       "nominees": [
         {
           "type": "discord",
-          "id": "672473663504777256"
+          "id": "320255061131526145"
         }
       ]
     },
-	{
-      "id": "beginners",
-      "title": "Новички года",
-      "description": "Лучшие новички сервера в этом году",
+    {
+      "id": "beginner",
+      "title": "Новичок года",
+      "description": "Самый активный новичок в этом году ~52 000 AP",
       "nominees": [
         {
           "type": "discord",
-          "id": "605496328440643588"
-        },
-        {
-          "type": "discord",
-          "id": "290506098052694028"
+          "id": "345845314340782090"
         }
       ]
     },
-	{
-      "id": "kirick",
-      "title": "Кирик года",
-      "description": "Главный кирик",
+    {
+      "id": "dodep-profit",
+      "title": "Додеп профит года",
+      "description": "Наивысший суммарный выигрыш в !dodep — 4 058,53 ZC",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "742099484246409257"
+        }
+      ]
+    },
+    {
+      "id": "dodep-jackpot",
+      "title": "Додеп джекпот года",
+      "description": "Наивысший единоразовый выигрыш в !dodep — 2 400 ZC",
       "nominees": [
         {
           "type": "discord",
@@ -145,10 +76,32 @@
         }
       ]
     },
-	{
-      "id": "alco",
-      "title": "Алкаш года",
-      "description": "Иссушитель ягермейстера",
+    {
+      "id": "dodep-loss",
+      "title": "Додеп проигрыш года",
+      "description": "Наивысший суммарный проигрыш в !dodep — 10 517,28 ZC",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "670263400755888128"
+        }
+      ]
+    },
+    {
+      "id": "zavarushka",
+      "title": "Чемпион заварушек года",
+      "description": "Чемпион в !zavarushka — 7 побед (из 10)",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "381773709729464320"
+        }
+      ]
+    },
+    {
+      "id": "active",
+      "title": "Актив года",
+      "description": "Самый активный участник — ~786 500 AP",
       "nominees": [
         {
           "type": "discord",
@@ -156,80 +109,72 @@
         }
       ]
     },
-	{
-      "id": "drop",
-      "title": "Дроп года",
-      "description": "За великий дроп Satisfactory 4 фаза",
+    {
+      "id": "game",
+      "title": "Игра года",
+      "description": "Самая частая игра в этом году",
       "nominees": [
         {
-          "type": "discord",
-          "id": "290506098052694028"
-        },
-		{
-          "type": "discord",
-          "id": "248765837698269184"
+          "type": "custom",
+          "title": "Dota 2",
+          "imageUrl": "assets/dota2.png"
         }
       ]
     },
-	{
-      "id": "dodep",
-      "title": "Додеп года",
-      "description": "За самое больше депнутое состояние",
+    {
+      "id": "clip",
+      "title": "Клип года",
+      "description": "404 Not Found (не скинули)",
       "nominees": [
         {
-          "type": "discord",
-          "id": "670263400755888128"
+          "type": "video",
+          "videoUrl": "assets/ny-typie.mp4"
         }
       ]
     },
-	{
-      "id": "first-kirick",
-      "title": "Кирик с первой года",
-      "description": "За самую большую серию кирика с первой",
+    {
+      "id": "member",
+      "title": "Участник года",
       "nominees": [
         {
           "type": "discord",
-          "id": "248765837698269184"
+          "id": "320255061131526145"
         }
       ]
     },
-	{
-      "id": "2weeks",
-      "title": "2 недели года",
-      "description": "За самое большое желание дать 2 недели",
+    {
+      "id": "fish",
+      "title": "Рыба года",
       "nominees": [
         {
           "type": "discord",
-          "id": "1059239238232715274"
+          "id": "253156084498432002"
         }
       ]
     },
-	{
-      "id": "fisher",
-      "title": "Рыбак года",
-      "description": "За самое искусный навык рыбалки без удочки",
+    {
+      "id": "ipadkid",
+      "title": "Айпадкид года",
       "nominees": [
         {
           "type": "discord",
-          "id": "292265841444126720"
+          "id": "1201453413200834573"
         }
       ]
     },
-	{
-      "id": "active",
-      "title": "Актив года",
-      "description": "Самый активный участник сервера",
+    {
+      "id": "sisuliki",
+      "title": "Сисюлики года",
       "nominees": [
         {
           "type": "discord",
-          "id": "670263400755888128"
+          "id": "449278505759539200"
         }
       ]
     },
-	{
-      "id": "zc",
-      "title": "Арбитраж года",
-      "description": "Самый большой баланс на момент номинации",
+    {
+      "id": "artist",
+      "title": "Художник года",
       "nominees": [
         {
           "type": "discord",
@@ -237,10 +182,9 @@
         }
       ]
     },
-	{
-      "id": "voice-time",
-      "title": "Время в войсе года",
-      "description": "Самый большое время в войс канале",
+    {
+      "id": "pizdaball",
+      "title": "Пиздабол года",
       "nominees": [
         {
           "type": "discord",
@@ -248,26 +192,121 @@
         }
       ]
     },
-	{
-      "id": "movie",
-      "title": "Фильм года",
-      "description": "Лучший фильм этого года",
-      "nominees": [
-        {
-          "type": "custom",
-          "title": "Сумерки",
-          "imageUrl": "assets/twilight.png"
-        }
-      ]
-    },
-	{
-      "id": "guardian",
-      "title": "Стражник года",
-      "description": "За охрану 2 бокалов",
+    {
+      "id": "dirty",
+      "title": "Грязнулька года",
       "nominees": [
         {
           "type": "discord",
-          "id": "1059239238232715274"
+          "id": "1201453413200834573"
+        }
+      ]
+    },
+    {
+      "id": "whiner",
+      "title": "Нытик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "253156084498432002"
+        }
+      ]
+    },
+    {
+      "id": "soldier",
+      "title": "Солдат года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "449278505759539200"
+        }
+      ]
+    },
+    {
+      "id": "multigamer",
+      "title": "Мультигеймер года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "320927703136206848"
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "title": "Дроп года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "290506098052694028"
+        },
+        {
+          "type": "discord",
+          "id": "739437809252958219"
+        },
+        {
+          "type": "discord",
+          "id": "742099484246409257"
+        }
+      ]
+    },
+    {
+      "id": "comfort",
+      "title": "Комфортик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "381773709729464320"
+        }
+      ]
+    },
+    {
+      "id": "pet",
+      "title": "Питомец года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "739437809252958219"
+        }
+      ]
+    },
+    {
+      "id": "pedik",
+      "title": "Педик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "290506098052694028"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "title": "Королева красоты года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "695598985087549481"
+        }
+      ]
+    },
+    {
+      "id": "comic",
+      "title": "Комик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "253156084498432002"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "Ивент года",
+      "nominees": [
+        {
+          "type": "custom",
+          "title": "Zeart Dota 2 Showmatch"
         }
       ]
     }
