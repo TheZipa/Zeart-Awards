@@ -3,35 +3,10 @@
   "siteSubtitle": "Годовые номинации участников Zeart",
   "nominations": [
     {
-      "id": "masterpiece",
-      "title": "Художники года",
-      "description": "Лучшие художники в этом году",
+      "id": "voice-channel",
+      "title": "Голосовой канал года",
+      "description": "Самый посещаемый голосовой канал — ~4 125 посещения",
       "nominees": [
-        {
-          "type": "discord",
-          "id": "381773709729464320",
-          "name": "Ну шо ты деревня",
-          "tag": "@utsume_sama",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/381773709729464320/866a75b6e756a3ea70461775f5d94f06.png?size=256"
-        },
-        {
-          "type": "discord",
-          "id": "420886647538712576",
-          "name": "Ну шо ты село",
-          "tag": "@viencess",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/420886647538712576/01a62bd3e499f8f4efecedf5a0b06fe1.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "voice-channels",
-      "title": "Голосовые каналы года",
-      "description": "Лучшие голосовые каналы этого года",
-      "nominees": [
-        {
-          "type": "custom",
-          "title": "Изотопия"
-        },
         {
           "type": "custom",
           "title": "Гараж"
@@ -39,290 +14,370 @@
       ]
     },
     {
-      "id": "member",
-      "title": "Участник года",
-      "description": "Самый лучший участник",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "290506098052694028",
-          "name": "TheZipa",
-          "tag": "@thezipa",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/290506098052694028/a_ee53e44f58aecc5602f0a73e4e8e5ae1.gif?size=256"
-        }
-      ]
-    },
-    {
-      "id": "pedik",
-      "title": "Педик года",
-      "description": "Самый главный гейчик",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "670263400755888128",
-          "name": "-Dettlaff-",
-          "tag": "@x_4_8_dettlaff_8_4_x",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/670263400755888128/8a2f8892d217b9e1d74b239a50e53b78.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "clip",
-      "title": "Клип года",
-      "description": "Лучший клип в этом году",
-      "nominees": [
-        {
-          "type": "video",
-          "videoUrl": "assets/pivos-door.mp4",
-          "title": "Dias vs Door - Outlast"
-        }
-      ]
-    },
-    {
-      "id": "game",
-      "title": "Игра года",
-      "description": "Лучшая игра этого года",
-      "nominees": [
-        {
-          "type": "custom",
-          "imageUrl": "assets/valorant.jpg",
-          "title": "VALORANT"
-        }
-      ]
-    },
-    {
-      "id": "ban",
-      "title": "Бан года",
-      "description": "Тот, кто больше всего заслуживает бан на сервере",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "853978169757794304",
-          "name": "mclovin",
-          "tag": "@macmillan7364",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/853978169757794304/2735283fca9bfb1831f4a47e84b5fcb2.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "pizdaball",
-      "title": "Пиздабол года",
-      "description": "Главный обманщик этого года",
+      "id": "voice-time",
+      "title": "Время в войсе года",
+      "description": "Наибольшое время в войсе за всё время — 158 д",
       "nominees": [
         {
           "type": "discord",
           "id": "320255061131526145",
-          "name": "девочка из прошлого",
+          "name": ":givelove:",
           "tag": "@vpixty",
           "avatarUrl": "https://cdn.discordapp.com/avatars/320255061131526145/186599bf3960632d6433b065204455c4.png?size=256"
         }
       ]
     },
     {
-      "id": "nerd",
-      "title": "Нёрд года",
-      "description": "Нёрд, гей, обсос",
+      "id": "voice-streak",
+      "title": "Время в войсе подряд года",
+      "description": "Наибольшое время в войсе подряд — 1 д 20 ч 11 мин",
       "nominees": [
         {
           "type": "discord",
-          "id": "672473663504777256",
-          "name": "SirAppo",
-          "tag": "@.sirappo",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/672473663504777256/1890a1cc34fecf54742cc38095041b29.png?size=256"
+          "id": "320255061131526145",
+          "name": ":givelove:",
+          "tag": "@vpixty",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/320255061131526145/186599bf3960632d6433b065204455c4.png?size=256"
         }
       ]
     },
     {
-      "id": "beginners",
-      "title": "Новички года",
-      "description": "Лучшие новички сервера в этом году",
+      "id": "beginner",
+      "title": "Новичок года",
+      "description": "Самый активный новичок в этом году ~52 000 AP",
       "nominees": [
         {
           "type": "discord",
-          "id": "605496328440643588",
-          "name": "metty",
-          "tag": "@metty04",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/605496328440643588/9aa498ff8f4cb559e9839771eaca2521.png?size=256"
-        },
-        {
-          "type": "discord",
-          "id": "290506098052694028",
-          "name": "TheZipa",
-          "tag": "@thezipa",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/290506098052694028/a_ee53e44f58aecc5602f0a73e4e8e5ae1.gif?size=256"
+          "id": "345845314340782090",
+          "name": "где мой спасат",
+          "tag": "@linet_",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/345845314340782090/2d916a34e65ec1774d035c23489da66d.png?size=256"
         }
       ]
     },
     {
-      "id": "kirick",
-      "title": "Кирик года",
-      "description": "Главный кирик",
+      "id": "dodep-profit",
+      "title": "Додеп профит года",
+      "description": "Наивысший суммарный выигрыш в !dodep — 4 058,53 ZC",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "742099484246409257",
+          "name": "Peanuts___",
+          "tag": "@krender59",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/742099484246409257/f76b9adc94c2ff9d700ca8fd0e8c2467.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "dodep-jackpot",
+      "title": "Додеп джекпот года",
+      "description": "Наивысший единоразовый выигрыш в !dodep — 2 400 ZC",
       "nominees": [
         {
           "type": "discord",
           "id": "449278505759539200",
-          "name": "Скромная фанатка ДАРЬЯНОЧКИ",
+          "name": "136 ддд",
           "tag": "@sosnoviybax",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/449278505759539200/d115da17356640350f735f28902b1bf9.png?size=256"
+          "avatarUrl": "https://cdn.discordapp.com/avatars/449278505759539200/f91272d8637dbfd8986ef0b5151f38e2.png?size=256"
         }
       ]
     },
     {
-      "id": "alco",
-      "title": "Алкаш года",
-      "description": "Иссушитель ягермейстера",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "320255061131526145",
-          "name": "девочка из прошлого",
-          "tag": "@vpixty",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/320255061131526145/186599bf3960632d6433b065204455c4.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "drop",
-      "title": "Дроп года",
-      "description": "За великий дроп Satisfactory 4 фаза",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "290506098052694028",
-          "name": "TheZipa",
-          "tag": "@thezipa",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/290506098052694028/a_ee53e44f58aecc5602f0a73e4e8e5ae1.gif?size=256"
-        },
-        {
-          "type": "discord",
-          "id": "248765837698269184",
-          "name": "Bodraugr",
-          "tag": "@nothingbefine",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/248765837698269184/05cea2fa392e304228eb3e026b6e483e.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "dodep",
-      "title": "Додеп года",
-      "description": "За самое больше депнутое состояние",
+      "id": "dodep-loss",
+      "title": "Додеп проигрыш года",
+      "description": "Наивысший суммарный проигрыш в !dodep — 10 517,28 ZC",
       "nominees": [
         {
           "type": "discord",
           "id": "670263400755888128",
           "name": "-Dettlaff-",
-          "tag": "@x_4_8_dettlaff_8_4_x",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/670263400755888128/8a2f8892d217b9e1d74b239a50e53b78.png?size=256"
+          "tag": "@48dettlaff84",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/670263400755888128/c423a1b86573f4151cf9abd12f8f49e9.png?size=256"
         }
       ]
     },
     {
-      "id": "first-kirick",
-      "title": "Кирик с первой года",
-      "description": "За самую большую серию кирика с первой",
+      "id": "zavarushka",
+      "title": "Чемпион заварушек года",
+      "description": "Чемпион в !zavarushka — 7 побед (из 10)",
       "nominees": [
         {
           "type": "discord",
-          "id": "248765837698269184",
-          "name": "Bodraugr",
-          "tag": "@nothingbefine",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/248765837698269184/05cea2fa392e304228eb3e026b6e483e.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "2weeks",
-      "title": "2 недели года",
-      "description": "За самое большое желание дать 2 недели",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "1059239238232715274",
-          "name": "PulseOne",
-          "tag": "@pulseone_",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/1059239238232715274/0798d59bfab44f295627c6a522ba79d3.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "fisher",
-      "title": "Рыбак года",
-      "description": "За самое искусный навык рыбалки без удочки",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "292265841444126720",
-          "name": "!6 игрок ПШ-Ц-Ц",
-          "tag": "@patsuha",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/292265841444126720/43348217dc23efa3858444d83ab511a1.png?size=256"
+          "id": "381773709729464320",
+          "name": "Ну шо ты деревня",
+          "tag": "@utsume_sama",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/381773709729464320/6ef8afd41b9b6572d6ff3b35800c24de.png?size=256"
         }
       ]
     },
     {
       "id": "active",
       "title": "Актив года",
-      "description": "Самый активный участник сервера",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "670263400755888128",
-          "name": "-Dettlaff-",
-          "tag": "@x_4_8_dettlaff_8_4_x",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/670263400755888128/8a2f8892d217b9e1d74b239a50e53b78.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "zc",
-      "title": "Арбитраж года",
-      "description": "Самый большой баланс на момент номинации",
-      "nominees": [
-        {
-          "type": "discord",
-          "id": "420886647538712576",
-          "name": "Ну шо ты село",
-          "tag": "@viencess",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/420886647538712576/01a62bd3e499f8f4efecedf5a0b06fe1.png?size=256"
-        }
-      ]
-    },
-    {
-      "id": "voice-time",
-      "title": "Время в войсе года",
-      "description": "Самый большое время в войс канале",
+      "description": "Самый активный участник — ~786 500 AP",
       "nominees": [
         {
           "type": "discord",
           "id": "320255061131526145",
-          "name": "девочка из прошлого",
+          "name": ":givelove:",
           "tag": "@vpixty",
           "avatarUrl": "https://cdn.discordapp.com/avatars/320255061131526145/186599bf3960632d6433b065204455c4.png?size=256"
         }
       ]
     },
     {
-      "id": "movie",
-      "title": "Фильм года",
-      "description": "Лучший фильм этого года",
+      "id": "game",
+      "title": "Игра года",
+      "description": "Самая частая игра в этом году",
       "nominees": [
         {
           "type": "custom",
-          "imageUrl": "assets/twilight.png",
-          "title": "Сумерки"
+          "imageUrl": "assets/dota2.png",
+          "title": "Dota 2"
         }
       ]
     },
     {
-      "id": "guardian",
-      "title": "Стражник года",
-      "description": "За охрану 2 бокалов",
+      "id": "clip",
+      "title": "Клип года",
+      "description": "404 Not Found (не скинули)",
+      "nominees": [
+        {
+          "type": "video",
+          "videoUrl": "assets/ny-typie.mp4",
+          "title": "ny typie"
+        }
+      ]
+    },
+    {
+      "id": "member",
+      "title": "Участник года",
       "nominees": [
         {
           "type": "discord",
-          "id": "1059239238232715274",
-          "name": "PulseOne",
-          "tag": "@pulseone_",
-          "avatarUrl": "https://cdn.discordapp.com/avatars/1059239238232715274/0798d59bfab44f295627c6a522ba79d3.png?size=256"
+          "id": "320255061131526145",
+          "name": ":givelove:",
+          "tag": "@vpixty",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/320255061131526145/186599bf3960632d6433b065204455c4.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "title": "Рыба года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "253156084498432002",
+          "name": "Ким 5 сПузом",
+          "tag": "@habanerodied",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/253156084498432002/6dad11bbb1eed3feceb52b98a7ed0436.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "ipadkid",
+      "title": "Айпадкид года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "1201453413200834573",
+          "name": "ipad kid",
+          "tag": "@joeisbro",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/1201453413200834573/d31e67a8f69a98bb16e044a15a531bee.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "sisuliki",
+      "title": "Сисюлики года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "449278505759539200",
+          "name": "136 ддд",
+          "tag": "@sosnoviybax",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/449278505759539200/f91272d8637dbfd8986ef0b5151f38e2.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "artist",
+      "title": "Художник года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "420886647538712576",
+          "name": "пиздец",
+          "tag": "@viencess",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/420886647538712576/ac40641e15a7d844e321617381697f33.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "pizdaball",
+      "title": "Пиздабол года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "320255061131526145",
+          "name": ":givelove:",
+          "tag": "@vpixty",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/320255061131526145/186599bf3960632d6433b065204455c4.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "dirty",
+      "title": "Грязнулька года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "1201453413200834573",
+          "name": "ipad kid",
+          "tag": "@joeisbro",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/1201453413200834573/d31e67a8f69a98bb16e044a15a531bee.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "whiner",
+      "title": "Нытик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "253156084498432002",
+          "name": "Ким 5 сПузом",
+          "tag": "@habanerodied",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/253156084498432002/6dad11bbb1eed3feceb52b98a7ed0436.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "soldier",
+      "title": "Солдат года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "449278505759539200",
+          "name": "136 ддд",
+          "tag": "@sosnoviybax",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/449278505759539200/f91272d8637dbfd8986ef0b5151f38e2.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "multigamer",
+      "title": "Мультигеймер года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "320927703136206848",
+          "name": "замеситель теста",
+          "tag": "@ntl666",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/320927703136206848/e09d8a2417d0d9b2f6407c97e0430007.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "title": "Дроп года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "290506098052694028",
+          "name": "TheZipa",
+          "tag": "@thezipa",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/290506098052694028/7f8d6a781e0bb96ab0e4881cf5974cad.png?size=256"
+        },
+        {
+          "type": "discord",
+          "id": "739437809252958219",
+          "name": "timkach",
+          "tag": "@timkach",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/739437809252958219/53e1469ca020f9d1f23e300ee3c56230.png?size=256"
+        },
+        {
+          "type": "discord",
+          "id": "742099484246409257",
+          "name": "Peanuts___",
+          "tag": "@krender59",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/742099484246409257/f76b9adc94c2ff9d700ca8fd0e8c2467.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "comfort",
+      "title": "Комфортик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "381773709729464320",
+          "name": "Ну шо ты деревня",
+          "tag": "@utsume_sama",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/381773709729464320/6ef8afd41b9b6572d6ff3b35800c24de.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "pet",
+      "title": "Питомец года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "739437809252958219",
+          "name": "timkach",
+          "tag": "@timkach",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/739437809252958219/53e1469ca020f9d1f23e300ee3c56230.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "pedik",
+      "title": "Педик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "290506098052694028",
+          "name": "TheZipa",
+          "tag": "@thezipa",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/290506098052694028/7f8d6a781e0bb96ab0e4881cf5974cad.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "title": "Королева красоты года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "695598985087549481",
+          "name": "yuri",
+          "tag": "@juilore",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/695598985087549481/ed055c160469fb617e2590f3aa133fe3.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "comic",
+      "title": "Комик года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "253156084498432002",
+          "name": "Ким 5 сПузом",
+          "tag": "@habanerodied",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/253156084498432002/6dad11bbb1eed3feceb52b98a7ed0436.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "Ивент года",
+      "nominees": [
+        {
+          "type": "custom",
+          "title": "Zeart Dota 2 Showmatch"
         }
       ]
     }
