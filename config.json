@@ -282,6 +282,7 @@
     {
       "id": "drop",
       "title": "Дроп года",
+      "description": "За дроп прохождения Baldur Gates 3",
       "nominees": [
         {
           "type": "discord",
