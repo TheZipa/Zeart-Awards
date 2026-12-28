@@ -2056,7 +2056,9 @@ const act = el('div', 'introActions');
         const panel = el('div', 'panel hero nomPanel');
 
         panel.appendChild(el('div', 'title', escapeHtml(nom.title || `Номинация ${idx+1}`)));
-        panel.appendChild(el('div', 'subtitle', escapeHtml(nom.description || '—')));
+        if (nom.description) {
+          panel.appendChild(el('div', 'subtitle', escapeHtml(nom.description)));
+        }
 
         const nomineesBlock = el('div', 'nomineesBlock');
         const flow = el('div', 'nomineesFlow');
