@@ -302,12 +302,23 @@
       ]
     },
     {
+      "id": "mem",
+      "title": "Мем года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "700552178187632640"
+        }
+      ]
+    },
+    {
       "id": "event",
       "title": "Ивент года",
+      "description": "А яяя?",
       "nominees": [
         {
           "type": "custom",
-          "title": "Zeart Dota 2 Showmatch"
+          "id": "700552178187632640"
         }
       ]
     }
