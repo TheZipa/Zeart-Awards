@@ -304,6 +304,7 @@
     {
       "id": "mem",
       "title": "Мем года",
+      "description": "А яяя?",
       "nominees": [
         {
           "type": "discord",
@@ -312,13 +313,22 @@
       ]
     },
     {
+      "id": "zavoz",
+      "title": "Завоз года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "1403481911795388567"
+        }
+      ]
+    },
+    {
       "id": "event",
       "title": "Ивент года",
-      "description": "А яяя?",
       "nominees": [
         {
           "type": "custom",
-          "id": "700552178187632640"
+          "title": "Zeart Dota 2 Showmatch"
         }
       ]
     }
