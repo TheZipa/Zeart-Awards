@@ -373,6 +373,33 @@
       ]
     },
     {
+      "id": "mem",
+      "title": "Мем года",
+      "description": "А яяя?",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "700552178187632640",
+          "name": "Волочкова с бокалом Просекко",
+          "tag": "@6ingi9",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/700552178187632640/7c5ab711efd808b22886b49a95a7e0eb.png?size=256"
+        }
+      ]
+    },
+    {
+      "id": "zavoz",
+      "title": "Завоз года",
+      "nominees": [
+        {
+          "type": "discord",
+          "id": "1403481911795388567",
+          "name": "|/\\_/\\|",
+          "tag": "@harakimi_",
+          "avatarUrl": "https://cdn.discordapp.com/avatars/1403481911795388567/1bc4fe977d09e5bf3db9289d3418b250.png?size=256"
+        }
+      ]
+    },
+    {
       "id": "event",
       "title": "Ивент года",
       "nominees": [
